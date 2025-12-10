@@ -1,0 +1,115 @@
+E:\4 корпус\МДК\ПР коды\PatternRush3\PatternRush3\obj\Debug\PatternRush3.csproj.AssemblyReference.cache
+E:\4 корпус\МДК\ПР коды\PatternRush3\PatternRush3\obj\Debug\DarkTheme.baml
+E:\4 корпус\МДК\ПР коды\PatternRush3\PatternRush3\obj\Debug\LightTheme.baml
+E:\4 корпус\МДК\ПР коды\PatternRush3\PatternRush3\obj\Debug\MainWindow.g.cs
+E:\4 корпус\МДК\ПР коды\PatternRush3\PatternRush3\obj\Debug\App.g.cs
+E:\4 корпус\МДК\ПР коды\PatternRush3\PatternRush3\obj\Debug\PatternRush3_MarkupCompile.cache
+E:\4 корпус\МДК\ПР коды\PatternRush3\PatternRush3\obj\Debug\PatternRush3_MarkupCompile.lref
+E:\4 корпус\МДК\ПР коды\PatternRush3\PatternRush3\bin\Debug\PatternRush3.exe.config
+E:\4 корпус\МДК\ПР коды\PatternRush3\PatternRush3\bin\Debug\PatternRush3.exe
+E:\4 корпус\МДК\ПР коды\PatternRush3\PatternRush3\bin\Debug\PatternRush3.pdb
+E:\4 корпус\МДК\ПР коды\PatternRush3\PatternRush3\obj\Debug\MainWindow.baml
+E:\4 корпус\МДК\ПР коды\PatternRush3\PatternRush3\obj\Debug\PatternRush3.g.resources
+E:\4 корпус\МДК\ПР коды\PatternRush3\PatternRush3\obj\Debug\PatternRush3.Properties.Resources.resources
+E:\4 корпус\МДК\ПР коды\PatternRush3\PatternRush3\obj\Debug\PatternRush3.csproj.GenerateResource.cache
+E:\4 корпус\МДК\ПР коды\PatternRush3\PatternRush3\obj\Debug\PatternRush3.csproj.CoreCompileInputs.cache
+E:\4 корпус\МДК\ПР коды\PatternRush3\PatternRush3\obj\Debug\PatternRush3.exe
+E:\4 корпус\МДК\ПР коды\PatternRush3\PatternRush3\obj\Debug\PatternRush3.pdb
+E:\4 корпус\МДК\ПР коды\PatternRush3\PatternRush3\obj\Debug\PatternRush3.exe.config
+E:\4 корпус\МДК\Курсач\PatternRush3\PatternRush3\bin\Debug\PatternRush3.exe.config
+E:\4 корпус\МДК\Курсач\PatternRush3\PatternRush3\bin\Debug\PatternRush3.exe
+E:\4 корпус\МДК\Курсач\PatternRush3\PatternRush3\bin\Debug\PatternRush3.pdb
+E:\4 корпус\МДК\Курсач\PatternRush3\PatternRush3\obj\Debug\PatternRush3.csproj.AssemblyReference.cache
+E:\4 корпус\МДК\Курсач\PatternRush3\PatternRush3\obj\Debug\PatternRush3.exe.config
+E:\4 корпус\МДК\Курсач\PatternRush3\PatternRush3\obj\Debug\DarkTheme.baml
+E:\4 корпус\МДК\Курсач\PatternRush3\PatternRush3\obj\Debug\LightTheme.baml
+E:\4 корпус\МДК\Курсач\PatternRush3\PatternRush3\obj\Debug\MainWindow.g.cs
+E:\4 корпус\МДК\Курсач\PatternRush3\PatternRush3\obj\Debug\App.g.cs
+E:\4 корпус\МДК\Курсач\PatternRush3\PatternRush3\obj\Debug\PatternRush3_MarkupCompile.cache
+E:\4 корпус\МДК\Курсач\PatternRush3\PatternRush3\obj\Debug\PatternRush3_MarkupCompile.lref
+E:\4 корпус\МДК\Курсач\PatternRush3\PatternRush3\obj\Debug\MainWindow.baml
+E:\4 корпус\МДК\Курсач\PatternRush3\PatternRush3\obj\Debug\PatternRush3.g.resources
+E:\4 корпус\МДК\Курсач\PatternRush3\PatternRush3\obj\Debug\PatternRush3.Properties.Resources.resources
+E:\4 корпус\МДК\Курсач\PatternRush3\PatternRush3\obj\Debug\PatternRush3.csproj.GenerateResource.cache
+E:\4 корпус\МДК\Курсач\PatternRush3\PatternRush3\obj\Debug\PatternRush3.csproj.CoreCompileInputs.cache
+E:\4 корпус\МДК\Курсач\PatternRush3\PatternRush3\obj\Debug\PatternRush3.exe
+E:\4 корпус\МДК\Курсач\PatternRush3\PatternRush3\obj\Debug\PatternRush3.pdb
+E:\4 корпус\МДК\22_КП_Ип1_23\PatternRush3\PatternRush3\obj\Debug\PatternRush3.csproj.AssemblyReference.cache
+E:\4 корпус\МДК\22_КП_Ип1_23\PatternRush3\PatternRush3\obj\Debug\PatternRush3.exe.config
+E:\4 корпус\МДК\22_КП_Ип1_23\PatternRush3\PatternRush3\obj\Debug\DarkTheme.baml
+E:\4 корпус\МДК\22_КП_Ип1_23\PatternRush3\PatternRush3\obj\Debug\LightTheme.baml
+E:\4 корпус\МДК\22_КП_Ип1_23\PatternRush3\PatternRush3\obj\Debug\MainWindow.g.cs
+E:\4 корпус\МДК\22_КП_Ип1_23\PatternRush3\PatternRush3\obj\Debug\App.g.cs
+E:\4 корпус\МДК\22_КП_Ип1_23\PatternRush3\PatternRush3\obj\Debug\PatternRush3_MarkupCompile.cache
+E:\4 корпус\МДК\22_КП_Ип1_23\PatternRush3\PatternRush3\obj\Debug\PatternRush3_MarkupCompile.lref
+E:\4 корпус\МДК\22_КП_Ип1_23\PatternRush3\PatternRush3\obj\Debug\PatternRush3.exe
+E:\4 корпус\МДК\22_КП_Ип1_23\PatternRush3\PatternRush3\obj\Debug\PatternRush3.pdb
+E:\4 корпус\МДК\22_КП_Ип1_23\PatternRush3\PatternRush3\bin\Debug\PatternRush3.exe.config
+E:\4 корпус\МДК\22_КП_Ип1_23\PatternRush3\PatternRush3\bin\Debug\PatternRush3.exe
+E:\4 корпус\МДК\22_КП_Ип1_23\PatternRush3\PatternRush3\bin\Debug\PatternRush3.pdb
+E:\4 корпус\МДК\22_КП_Ип1_23\PatternRush3\PatternRush3\obj\Debug\MainWindow.baml
+E:\4 корпус\МДК\22_КП_Ип1_23\PatternRush3\PatternRush3\obj\Debug\PatternRush3.g.resources
+E:\4 корпус\МДК\22_КП_Ип1_23\PatternRush3\PatternRush3\obj\Debug\PatternRush3.Properties.Resources.resources
+E:\4 корпус\МДК\22_КП_Ип1_23\PatternRush3\PatternRush3\obj\Debug\PatternRush3.csproj.GenerateResource.cache
+E:\4 корпус\МДК\22_КП_Ип1_23\PatternRush3\PatternRush3\obj\Debug\PatternRush3.csproj.CoreCompileInputs.cache
+E:\4 корпус\МДК\22_КП_Ип1_23\PatternRush3\PatternRush3\obj\Debug\PatternRush3_Content.g.cs
+E:\4 корпус\МДК\22_КП_Ип1_23\PatternRush3\PatternRush3\bin\Debug\Microsoft.Win32.Registry.dll
+E:\4 корпус\МДК\22_КП_Ип1_23\PatternRush3\PatternRush3\bin\Debug\NAudio.Asio.dll
+E:\4 корпус\МДК\22_КП_Ип1_23\PatternRush3\PatternRush3\bin\Debug\NAudio.Core.dll
+E:\4 корпус\МДК\22_КП_Ип1_23\PatternRush3\PatternRush3\bin\Debug\NAudio.dll
+E:\4 корпус\МДК\22_КП_Ип1_23\PatternRush3\PatternRush3\bin\Debug\NAudio.Midi.dll
+E:\4 корпус\МДК\22_КП_Ип1_23\PatternRush3\PatternRush3\bin\Debug\NAudio.Wasapi.dll
+E:\4 корпус\МДК\22_КП_Ип1_23\PatternRush3\PatternRush3\bin\Debug\NAudio.WinForms.dll
+E:\4 корпус\МДК\22_КП_Ип1_23\PatternRush3\PatternRush3\bin\Debug\NAudio.WinMM.dll
+E:\4 корпус\МДК\22_КП_Ип1_23\PatternRush3\PatternRush3\bin\Debug\System.Security.AccessControl.dll
+E:\4 корпус\МДК\22_КП_Ип1_23\PatternRush3\PatternRush3\bin\Debug\System.Security.Principal.Windows.dll
+E:\4 корпус\МДК\22_КП_Ип1_23\PatternRush3\PatternRush3\bin\Debug\Microsoft.Win32.Registry.xml
+E:\4 корпус\МДК\22_КП_Ип1_23\PatternRush3\PatternRush3\bin\Debug\NAudio.xml
+E:\4 корпус\МДК\22_КП_Ип1_23\PatternRush3\PatternRush3\bin\Debug\NAudio.Asio.xml
+E:\4 корпус\МДК\22_КП_Ип1_23\PatternRush3\PatternRush3\bin\Debug\NAudio.Core.xml
+E:\4 корпус\МДК\22_КП_Ип1_23\PatternRush3\PatternRush3\bin\Debug\NAudio.Midi.xml
+E:\4 корпус\МДК\22_КП_Ип1_23\PatternRush3\PatternRush3\bin\Debug\NAudio.Wasapi.xml
+E:\4 корпус\МДК\22_КП_Ип1_23\PatternRush3\PatternRush3\bin\Debug\NAudio.WinForms.xml
+E:\4 корпус\МДК\22_КП_Ип1_23\PatternRush3\PatternRush3\bin\Debug\NAudio.WinMM.xml
+E:\4 корпус\МДК\22_КП_Ип1_23\PatternRush3\PatternRush3\bin\Debug\System.Security.AccessControl.xml
+E:\4 корпус\МДК\22_КП_Ип1_23\PatternRush3\PatternRush3\bin\Debug\System.Security.Principal.Windows.xml
+E:\4 корпус\МДК\22_КП_Ип1_23\PatternRush3\PatternRush3\obj\Debug\PatternR.F191B429.Up2Date
+D:\4 корпус\МДК\22_КП_Ип1_23\PatternRush3\PatternRush3\bin\Debug\PatternRush3.exe.config
+D:\4 корпус\МДК\22_КП_Ип1_23\PatternRush3\PatternRush3\bin\Debug\PatternRush3.exe
+D:\4 корпус\МДК\22_КП_Ип1_23\PatternRush3\PatternRush3\bin\Debug\PatternRush3.pdb
+D:\4 корпус\МДК\22_КП_Ип1_23\PatternRush3\PatternRush3\bin\Debug\Microsoft.Win32.Registry.dll
+D:\4 корпус\МДК\22_КП_Ип1_23\PatternRush3\PatternRush3\bin\Debug\NAudio.Asio.dll
+D:\4 корпус\МДК\22_КП_Ип1_23\PatternRush3\PatternRush3\bin\Debug\NAudio.Core.dll
+D:\4 корпус\МДК\22_КП_Ип1_23\PatternRush3\PatternRush3\bin\Debug\NAudio.dll
+D:\4 корпус\МДК\22_КП_Ип1_23\PatternRush3\PatternRush3\bin\Debug\NAudio.Midi.dll
+D:\4 корпус\МДК\22_КП_Ип1_23\PatternRush3\PatternRush3\bin\Debug\NAudio.Wasapi.dll
+D:\4 корпус\МДК\22_КП_Ип1_23\PatternRush3\PatternRush3\bin\Debug\NAudio.WinForms.dll
+D:\4 корпус\МДК\22_КП_Ип1_23\PatternRush3\PatternRush3\bin\Debug\NAudio.WinMM.dll
+D:\4 корпус\МДК\22_КП_Ип1_23\PatternRush3\PatternRush3\bin\Debug\System.Security.AccessControl.dll
+D:\4 корпус\МДК\22_КП_Ип1_23\PatternRush3\PatternRush3\bin\Debug\System.Security.Principal.Windows.dll
+D:\4 корпус\МДК\22_КП_Ип1_23\PatternRush3\PatternRush3\bin\Debug\Microsoft.Win32.Registry.xml
+D:\4 корпус\МДК\22_КП_Ип1_23\PatternRush3\PatternRush3\bin\Debug\NAudio.xml
+D:\4 корпус\МДК\22_КП_Ип1_23\PatternRush3\PatternRush3\bin\Debug\NAudio.Asio.xml
+D:\4 корпус\МДК\22_КП_Ип1_23\PatternRush3\PatternRush3\bin\Debug\NAudio.Core.xml
+D:\4 корпус\МДК\22_КП_Ип1_23\PatternRush3\PatternRush3\bin\Debug\NAudio.Midi.xml
+D:\4 корпус\МДК\22_КП_Ип1_23\PatternRush3\PatternRush3\bin\Debug\NAudio.Wasapi.xml
+D:\4 корпус\МДК\22_КП_Ип1_23\PatternRush3\PatternRush3\bin\Debug\NAudio.WinForms.xml
+D:\4 корпус\МДК\22_КП_Ип1_23\PatternRush3\PatternRush3\bin\Debug\NAudio.WinMM.xml
+D:\4 корпус\МДК\22_КП_Ип1_23\PatternRush3\PatternRush3\bin\Debug\System.Security.AccessControl.xml
+D:\4 корпус\МДК\22_КП_Ип1_23\PatternRush3\PatternRush3\bin\Debug\System.Security.Principal.Windows.xml
+D:\4 корпус\МДК\22_КП_Ип1_23\PatternRush3\PatternRush3\obj\Debug\PatternRush3.csproj.AssemblyReference.cache
+D:\4 корпус\МДК\22_КП_Ип1_23\PatternRush3\PatternRush3\obj\Debug\DarkTheme.baml
+D:\4 корпус\МДК\22_КП_Ип1_23\PatternRush3\PatternRush3\obj\Debug\LightTheme.baml
+D:\4 корпус\МДК\22_КП_Ип1_23\PatternRush3\PatternRush3\obj\Debug\MainWindow.g.cs
+D:\4 корпус\МДК\22_КП_Ип1_23\PatternRush3\PatternRush3\obj\Debug\App.g.cs
+D:\4 корпус\МДК\22_КП_Ип1_23\PatternRush3\PatternRush3\obj\Debug\PatternRush3_Content.g.cs
+D:\4 корпус\МДК\22_КП_Ип1_23\PatternRush3\PatternRush3\obj\Debug\PatternRush3_MarkupCompile.cache
+D:\4 корпус\МДК\22_КП_Ип1_23\PatternRush3\PatternRush3\obj\Debug\PatternRush3_MarkupCompile.lref
+D:\4 корпус\МДК\22_КП_Ип1_23\PatternRush3\PatternRush3\obj\Debug\MainWindow.baml
+D:\4 корпус\МДК\22_КП_Ип1_23\PatternRush3\PatternRush3\obj\Debug\PatternRush3.g.resources
+D:\4 корпус\МДК\22_КП_Ип1_23\PatternRush3\PatternRush3\obj\Debug\PatternRush3.Properties.Resources.resources
+D:\4 корпус\МДК\22_КП_Ип1_23\PatternRush3\PatternRush3\obj\Debug\PatternRush3.csproj.GenerateResource.cache
+D:\4 корпус\МДК\22_КП_Ип1_23\PatternRush3\PatternRush3\obj\Debug\PatternRush3.csproj.CoreCompileInputs.cache
+D:\4 корпус\МДК\22_КП_Ип1_23\PatternRush3\PatternRush3\obj\Debug\PatternR.F191B429.Up2Date
+D:\4 корпус\МДК\22_КП_Ип1_23\PatternRush3\PatternRush3\obj\Debug\PatternRush3.exe
+D:\4 корпус\МДК\22_КП_Ип1_23\PatternRush3\PatternRush3\obj\Debug\PatternRush3.pdb

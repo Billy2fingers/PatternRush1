@@ -1,0 +1,125 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <Style x:Key="imgClose" TargetType="Image">
+        <Setter Property="Width" Value="30"/>
+        <Setter Property="Height" Value="30"/>
+        <Setter Property="VerticalAlignment" Value="Top"/>
+        <Setter Property="HorizontalAlignment" Value="Right"/>
+        <Setter Property="Margin" Value="0 13 13 0"/>
+        <Style.Triggers>
+            <Trigger Property="IsMouseOver" Value="True">
+                <Setter Property="RenderTransform">
+                    <Setter.Value>
+                        <ScaleTransform ScaleX="1.1" ScaleY="1.1"/>
+                    </Setter.Value>
+                </Setter>
+            </Trigger>
+        </Style.Triggers>
+    </Style>
+
+    <Style x:Key="TextBlockHeaderStyle" TargetType="TextBlock">
+        <Setter Property="FontSize" Value="40"/>
+        <Setter Property="Foreground" Value="#FF8C00"/>
+        <Setter Property="HorizontalAlignment" Value="Center"/>
+    </Style>
+
+    <SolidColorBrush x:Key="PatternForegroundBrush" Color="White"/>
+    
+    <Style x:Key="TextBlockBottomStyle" TargetType="TextBlock">
+        <Setter Property="FontSize" Value="15"/>
+        <Setter Property="Foreground" Value="LightGray"/>
+    </Style>
+
+    <Style x:Key="ArrowButtonStyle" TargetType="Button">
+        <Setter Property="Height" Value="55"/>
+        <Setter Property="Width" Value="55"/>
+        <Setter Property="Background" Value="#363636"/>
+        <Setter Property="BorderBrush" Value="#1A1A1A"/>
+        <Setter Property="Foreground" Value="White"/>
+        <Setter Property="Margin" Value="5"/>
+        <Setter Property="FontSize" Value="30"/>
+        <Setter Property="FontWeight" Value="Bold"/>
+    </Style>
+
+    <Style x:Key="ResetButtonStyle" TargetType="Button">
+        <Setter Property="Height" Value="55"/>
+        <Setter Property="Width" Value="55"/>
+        <Setter Property="Background" Value="#363636"/>
+        <Setter Property="BorderBrush" Value="#1A1A1A"/>
+        <Setter Property="Foreground" Value="White"/>
+        <Setter Property="Margin" Value="5"/>
+        <Setter Property="FontSize" Value="9"/>
+        <Setter Property="FontWeight" Value="Bold"/>
+    </Style>
+
+    <Style x:Key="SettingsButtonStyle" TargetType="Button">
+        <Setter Property="Height" Value="55"/>
+        <Setter Property="Width" Value="55"/>
+        <Setter Property="Background" Value="#363636"/>
+        <Setter Property="BorderBrush" Value="#1A1A1A"/>
+        <Setter Property="Foreground" Value="White"/>
+        <Setter Property="Margin" Value="5"/>
+        <Setter Property="FontSize" Value="30"/>
+        <Setter Property="FontWeight" Value="Bold"/>
+    </Style>
+
+    <Style x:Key="RoundStyle" TargetType="TextBlock">
+        <Setter Property="FontSize" Value="27"/>
+        <Setter Property="Foreground" Value="White"/>
+    </Style>
+
+    <Style x:Key="RoundCountStyle" TargetType="TextBlock">
+        <Setter Property="FontSize" Value="27"/>
+        <Setter Property="Foreground" Value="#FF8C00"/>
+    </Style>
+
+    <Style x:Key="RecordStyle" TargetType="TextBlock">
+        <Setter Property="FontSize" Value="16"/>
+        <Setter Property="Foreground" Value="White"/>
+    </Style>
+
+    <Style x:Key="RecordCountStyle" TargetType="TextBlock">
+        <Setter Property="FontSize" Value="16"/>
+        <Setter Property="Foreground" Value="#FF8C00"/>
+    </Style>
+
+    <Style x:Key="ScoureStyle" TargetType="TextBlock">
+        <Setter Property="FontSize" Value="27"/>
+        <Setter Property="Foreground" Value="White"/>
+    </Style>
+    <Style x:Key="ScoureCountStyle" TargetType="TextBlock">
+        <Setter Property="FontSize" Value="27"/>
+        <Setter Property="Foreground" Value="#FF8C00"/>
+    </Style>
+
+    <Style x:Key="BackgroundStyle" TargetType="Border">
+        <Setter Property="Background" Value="#363636"/>
+    </Style>
+
+    <Style x:Key="SecondaryBackgroundStyle" TargetType="Border">
+        <Setter Property="Background" Value="#363636"/>
+    </Style>
+
+    <Style x:Key="CardStyle" TargetType="Border">
+        <Setter Property="Background" Value="#363636"/>
+        <Setter Property="BorderBrush" Value="#DEE2E6"/>
+        <Setter Property="BorderThickness" Value="1"/>
+    </Style>
+
+    <Style x:Key="combinatyonStyle" TargetType="TextBlock">
+        <Setter Property="FontSize" Value="40"/>
+        <Setter Property="Foreground" Value="#DEE2E6"/>
+        <Setter Property="HorizontalAlignment" Value="Center"/>
+        <Setter Property="VerticalAlignment" Value="Center"/>
+    </Style>
+
+    <!-- Остальные стили... -->
+
+    <Style x:Key="PatternElementStyle" TargetType="TextBlock">
+        <Setter Property="FontSize" Value="40"/>
+        <Setter Property="FontWeight" Value="Bold"/>
+        <Setter Property="Margin" Value="10, 5"/>
+        <Setter Property="Foreground" Value="{DynamicResource PatternForegroundBrush}"/>
+    </Style>
+</ResourceDictionary>

@@ -1,0 +1,278 @@
+﻿<Window x:Class="PatternRush3.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:PatternRush3"
+        mc:Ignorable="d" WindowStartupLocation="CenterScreen" WindowStyle="None" AllowsTransparency="True" Background="Transparent"
+        Title="MainWindow" Height="600" Width="1000"
+        KeyDown="Window_KeyDown"
+        Focusable="True"
+        Icon="/foto/иконка.png">
+
+    <Window.Resources>
+        <Style x:Key="PatternElementStyle" TargetType="TextBlock">
+            <Setter Property="FontSize" Value="32"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+            <Setter Property="Foreground" Value="{DynamicResource PatternForegroundBrush}"/>
+            <Setter Property="Margin" Value="10,0,10,0"/>
+            <Setter Property="HorizontalAlignment" Value="Center"/>
+            <Setter Property="VerticalAlignment" Value="Center"/>
+        </Style>
+    </Window.Resources>
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="0.10*"/>
+            <RowDefinition/>
+            <RowDefinition Height="0.05*"/>
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition/>
+            <ColumnDefinition/>
+            <ColumnDefinition/>
+        </Grid.ColumnDefinitions>
+
+        <!--Боковая панель-->
+        <Border x:Name="SlidePanel" Grid.Row="0" Grid.RowSpan="3" Grid.Column="2"
+        Background="#1E1E1E" Width="0" HorizontalAlignment="Right"
+        Panel.ZIndex="1">
+            <Border.Effect>
+                <DropShadowEffect ShadowDepth="5" Direction="0" Color="Black" Opacity="0.3"/>
+            </Border.Effect>
+            <StackPanel Margin="15" VerticalAlignment="Top">
+                <TextBlock Text="SETTINGS" Foreground="White" FontWeight="Bold" FontSize="16" Margin="0,0,0,15"/>
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="20"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="15"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="20"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="15"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="15"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="15"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="15"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="15"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="15"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="15"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="15"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="15"/>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="0.4*"/>
+                    </Grid.ColumnDefinitions>
+                    <TextBlock Grid.Row="0" Text="TIMER" FontSize="16" FontWeight="Bold" Foreground="White" HorizontalAlignment="Left"/>
+                    <TextBlock Grid.Row="2" Text="TIMER DURATION (SEC)" FontSize="12" Foreground="LightGray" HorizontalAlignment="Left"/>
+                    <TextBox x:Name="Timer_time" Grid.Row="2" Grid.Column="1" Text="10" Background="#404040" Foreground="LightGray" HorizontalAlignment="Center" Width="60" FontSize="12"/>
+
+                    <TextBlock Grid.Row="4" Text="Key bindings" FontSize="16" FontWeight="Bold" Foreground="White" HorizontalAlignment="Left"/>
+                    <TextBlock Grid.Row="6" Text="KEY UP" FontSize="12" Foreground="LightGray" HorizontalAlignment="Left"/>
+                    <TextBox x:Name="KeyU" Grid.Row="6" Grid.Column="1" Text="" Background="#404040" Foreground="LightGray" 
+         HorizontalAlignment="Center" Width="60" FontSize="12" IsReadOnly="True"
+         PreviewKeyDown="KeyU_PreviewKeyDown" ToolTip="Нажмите любую клавишу для назначения"/>
+
+                    <TextBlock Grid.Row="8" Text="KEY DOWN" FontSize="12" Foreground="LightGray" HorizontalAlignment="Left"/>
+                    <TextBox x:Name="KeyD" Grid.Row="8" Grid.Column="1" Background="#404040" Foreground="LightGray" 
+         HorizontalAlignment="Center" Width="60" FontSize="12" IsReadOnly="True"
+         PreviewKeyDown="KeyD_PreviewKeyDown" ToolTip="Нажмите любую клавишу для назначения"/>
+
+                    <TextBlock Grid.Row="10" Text="KEY LEFT" FontSize="12" Foreground="LightGray" HorizontalAlignment="Left"/>
+                    <TextBox x:Name="KeyL" Grid.Row="10" Grid.Column="1" Background="#404040" Foreground="LightGray" 
+         HorizontalAlignment="Center" Width="60" FontSize="12" IsReadOnly="True"
+         PreviewKeyDown="KeyL_PreviewKeyDown" ToolTip="Нажмите любую клавишу для назначения"/>
+
+                    <TextBlock Grid.Row="12" Text="KEY RIGHT" FontSize="12" Foreground="LightGray" HorizontalAlignment="Left"/>
+                    <TextBox x:Name="KeyR" Grid.Row="12" Grid.Column="1" Background="#404040" Foreground="LightGray" 
+         HorizontalAlignment="Center" Width="60" FontSize="12" IsReadOnly="True"
+         PreviewKeyDown="KeyR_PreviewKeyDown" ToolTip="Нажмите любую клавишу для назначения"/>
+
+                    <TextBlock Grid.Row="14" Text="THEME" FontSize="16" FontWeight="Bold" Foreground="White" HorizontalAlignment="Left"/>
+                    <RadioButton x:Name="Darktheme" IsChecked="True" Grid.Row="16" Grid.Column="0" Content="DARK THEME" FontSize="12" Foreground="LightGray" HorizontalAlignment="Left" Checked="Darktheme_Checked"/>
+                    <RadioButton x:Name="Lighttheme" Grid.Row="18" Grid.Column="0" Content="LIGHT THEME" FontSize="12" Foreground="LightGray" HorizontalAlignment="Left" Checked="Lighttheme_Checked"/>
+
+                    <TextBlock Grid.Row="20" Text="Audio" FontSize="16" FontWeight="Bold" Foreground="White" HorizontalAlignment="Left"/>
+                    <ToggleButton Grid.Row="22" x:Name="SoundToggleButton" Content="🔊 Вкл звук" Margin="0,5" Click="SoundToggleButton_Click"/>
+
+                    <Button x:Name="Apply" Click="Apply_Click" Grid.Row="24" Grid.Column="1" Content="APPLY"/>
+                </Grid>
+
+                <Rectangle Height="1" Fill="#404040" Margin="0,15,0,15"/>
+
+                <Button x:Name="Cansel" Click="Cansel_Click" Content="EXIT" Foreground="#FF6B6B" 
+                Background="Transparent" BorderThickness="0"
+                HorizontalContentAlignment="Left" Padding="0,8"
+                FontSize="14"/>
+            </StackPanel>
+        </Border>
+
+        <Rectangle x:Name="Overlay" Grid.Row="0" Grid.RowSpan="3" Grid.ColumnSpan="3"
+           Fill="#80000000" Opacity="0" Panel.ZIndex="0"
+           Visibility="Collapsed">
+            <Rectangle.InputBindings>
+                <MouseBinding MouseAction="LeftClick" Command="{Binding ClosePanelCommand}"/>
+            </Rectangle.InputBindings>
+        </Rectangle>
+
+        <Border Grid.Row="0" Grid.ColumnSpan="3" Style="{DynamicResource CardStyle}"/>
+
+        <!--Вверхнее название-->
+
+        <Image Source="/foto/close.png" Grid.Row="0" Grid.Column="3" Panel.ZIndex="1" MouseUp="Image_MouseUp" Style="{DynamicResource imgClose}"/>
+
+        <Grid Grid.Row="0" Grid.ColumnSpan="3">
+            <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center">
+                <TextBlock Text="Pattern Rush" Style="{DynamicResource TextBlockHeaderStyle}"/>
+            </StackPanel>
+        </Grid>
+
+        <!--Основное поле-->
+        <Border Grid.Row="1" Grid.ColumnSpan="3" Style="{DynamicResource SecondaryBackgroundStyle}"/>
+
+        <Grid Grid.Row="1" Grid.ColumnSpan="3">
+            <Grid.RowDefinitions>
+                <RowDefinition/>
+                <RowDefinition/>
+                <RowDefinition/>
+                <RowDefinition/>
+                <RowDefinition/>
+                <RowDefinition/>
+                <RowDefinition/>
+                <RowDefinition/>
+            </Grid.RowDefinitions>
+
+            <!--Кнопки-->
+            <Border Grid.Row="6" HorizontalAlignment="Center">
+                <StackPanel Grid.Row="6">
+                    <Button x:Name="ArrowU" KeyDown="Window_KeyDown" Content="↑" Style="{DynamicResource ArrowButtonStyle}" Visibility="Hidden"/>
+                </StackPanel>
+            </Border>
+
+            <Grid Grid.Row="7">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition/>
+                    <ColumnDefinition Width="70"/>
+                    <ColumnDefinition/>
+                </Grid.ColumnDefinitions>
+                <Button x:Name="ArrowD" KeyDown="Window_KeyDown" Content="↓" Style="{DynamicResource ArrowButtonStyle}" Grid.Column="1" Visibility="Hidden"/>
+                <Button x:Name="ArrowL" KeyDown="Window_KeyDown" Content="←" Style="{DynamicResource ArrowButtonStyle}" Grid.Column="0" HorizontalAlignment="Right" Visibility="Hidden"/>
+                <Button x:Name="ArrowR" KeyDown="Window_KeyDown" Content="→" Style="{DynamicResource ArrowButtonStyle}" Grid.Column="2" HorizontalAlignment="Left" Visibility="Hidden"/>
+            </Grid>
+
+            <!--Полоски-->
+            <Border Grid.Row="5">
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition/>
+                        <RowDefinition/>
+                    </Grid.RowDefinitions>
+                    <StackPanel Grid.Row="0">
+                        <ProgressBar x:Name="progressBar" Height="20" Minimum="0" Maximum="100" Value="100" Foreground="#FF8C00" Background="LightGray"/>
+                    </StackPanel>
+                    <StackPanel Grid.Row="1">
+                        <TextBlock x:Name="TimeText" Style="{DynamicResource RoundStyle}" Visibility="Hidden"/>
+                    </StackPanel>
+                </Grid>
+            </Border>
+
+            <!--Поле комбинаций-->
+            <StackPanel Grid.Row="4" Grid.Column="1" x:Name="PatternDisplayPanel" Orientation="Horizontal" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+
+            <Border Grid.Row="3">
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition/>
+                        <RowDefinition/>
+                    </Grid.RowDefinitions>
+                    <StackPanel Grid.Row="1" Background="#FF8C00"/>
+                </Grid>
+            </Border>
+
+            <!--Кнопка вызова боковой панели-->
+            <Border Grid.Row="0" Grid.ColumnSpan="3">
+                <Button x:Name="Menubutton" Click="Menubutton_Click" HorizontalAlignment="Right" Content="☰" Style="{DynamicResource SettingsButtonStyle}"/>
+            </Border>
+
+            <!--Дополнительные элементы-->
+            <Border Grid.Row="1">
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition/>
+                        <RowDefinition/>
+                    </Grid.RowDefinitions>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="2*"/>
+                        <ColumnDefinition Width="*"/>
+                    </Grid.ColumnDefinitions>
+
+                    <!--Раунды-->
+                    <StackPanel Grid.Row="0" Grid.Column="0">
+                        <TextBlock Text="Round" HorizontalAlignment="Right" Style="{DynamicResource RoundStyle}"/>
+                    </StackPanel>
+                    <StackPanel Grid.Row="1" Grid.Column="0">
+                        <TextBlock x:Name="RoundCount" Text="1" HorizontalAlignment="Right" Style="{DynamicResource RoundCountStyle}"/>
+                    </StackPanel>
+                    <!--Счет-->
+                    <StackPanel Grid.Row="0" Grid.Column="2" HorizontalAlignment="Right" Margin="0,0,0,32" Grid.RowSpan="2" Width="250">
+                        <TextBlock x:Name="ScoreCount" Text="0" HorizontalAlignment="Left" Style="{DynamicResource ScoureCountStyle}"/>
+                    </StackPanel>
+                    <StackPanel Grid.Row="1" Grid.Column="2">
+                        <TextBlock Text="SCORE" HorizontalAlignment="Left" Style="{DynamicResource ScoureStyle}"/>
+                    </StackPanel>
+                </Grid>
+            </Border>
+            <Border Grid.Row="2">
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition/>
+                        <RowDefinition/>
+                    </Grid.RowDefinitions>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="2.5*"/>
+                        <ColumnDefinition/>
+                    </Grid.ColumnDefinitions>
+                    <StackPanel Grid.Row="0" Grid.Column="1">
+                        <Grid>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="*"/>
+                                <ColumnDefinition Width="4*"/>
+                            </Grid.ColumnDefinitions>
+                            <Grid.RowDefinitions>
+                                <RowDefinition/>
+                                <RowDefinition/>
+                            </Grid.RowDefinitions>
+                            <!--Рекорд-->
+                            <TextBlock Text="Record:" HorizontalAlignment="Left" Style="{DynamicResource RecordStyle}" Grid.Column="0" Grid.Row="0"/>
+                            <TextBlock x:Name="RecordCount" Text="0" HorizontalAlignment="Left" Grid.Column="1" Grid.Row="0" Style="{DynamicResource RecordCountStyle}"/>
+                        </Grid>
+                    </StackPanel>
+                </Grid>
+            </Border>
+            <Button x:Name="ResetButton" Click="ResetButton_Click" Content="Перезагрузка" HorizontalAlignment="Left" Margin="880,0,0,0" Grid.Row="7" VerticalAlignment="Center" Height="45" Width="110" Style="{DynamicResource ResetButtonStyle}"/>
+            <Button x:Name="SaveResults" Click="SaveResults_Click" Content="Сохранение результата" HorizontalAlignment="Left" Margin="880,18,0,0" Grid.Row="6" VerticalAlignment="Top" Height="38" Width="110" Style="{DynamicResource ResetButtonStyle}"/>
+        </Grid>
+
+        <Border Grid.Row="2" Grid.ColumnSpan="3" Style="{DynamicResource CardStyle}"/>
+
+        <!--Низ формы-->
+        <Grid Grid.Row="2" Grid.ColumnSpan="3">
+            <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center">
+                <TextBlock Text="Use arrow buttons or keyboard arrows (↑ ↓ ← →) to input sequences" Style="{DynamicResource TextBlockBottomStyle}"/>
+            </StackPanel>
+        </Grid>
+
+    </Grid>
+</Window>
